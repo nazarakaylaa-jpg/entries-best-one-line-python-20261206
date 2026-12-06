@@ -2,7 +2,7 @@
 
 Writes the one-liner (185 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt
 (fallback /output/entry.txt). The line itself, run as written, prints a
-78x24 ASCII rendering of the Mandelbrot set: 40 escape-time iterations of
+78x25 ASCII rendering of the Mandelbrot set: 40 escape-time iterations of
 z = z*z + c over the complex plane, via functools.reduce.
 """
 
